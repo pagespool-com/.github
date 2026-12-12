@@ -2,7 +2,4 @@ blank_issues_enabled: true
 contact_links:
   - name: Support
     url: https://pagespool.com/support
-    about: Questions about your account, billing or the API.
-  - name: API docs
-    url: https://api.pagespool.com/docs
-    about: The reference for every endpoint.
+    about: Questions about your account or billing.
